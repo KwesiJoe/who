@@ -11,7 +11,7 @@ async function bootstrap() {
   // Swagger setup
   const swaggerConfig = new DocumentBuilder()
     .setTitle('Some Auth System API')
-    .setDescription('Authentication system with OTP and guest user support')
+    .setDescription('Authentication system')
     .setVersion('1.0')
     .build();
 
