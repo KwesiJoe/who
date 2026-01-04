@@ -14,6 +14,7 @@ async function bootstrap() {
     .setTitle('Some Auth System API')
     .setDescription('Authentication system')
     .setVersion('1.0')
+    .addBearerAuth()
     .build();
 
   const documentFactory = () => SwaggerModule.createDocument(
